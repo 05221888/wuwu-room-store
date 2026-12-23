@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "name": "大肥猪房间商店",
+  "updatedAt": "2026-12-23T14:20:27Z",
+  "rooms": [
+    {
+      "id": "book",
+      "name": "书房",
+      "version": "2.0.0",
+      "description": "纯壳版 · 不带书源 · 可导入 Legado 书源",
+      "author": "五五客厅",
+      "color": "#b4691c",
+      "emoji": "📚",
+      "tags": [
+        "阅读",
+        "找书"
+      ],
+      "size": 51651,
+      "sha256": "30c390c44504e642cf6f1bd76206ce7321b9eb0a0bd76bf649a41c54f411f08b",
+      "url": "packages/book-2.0.0.dfzroom"
+    },
+    {
+      "id": "notes",
+      "name": "随手记",
+      "version": "1.0.0",
+      "description": "不用登录的便签 · 离线保存 · 一屏写完",
+      "author": "五五客厅示例",
+      "color": "#c9742a",
+      "emoji": "📝",
+      "tags": [
+        "效率",
+        "笔记"
+      ],
+      "size": 2974,
+      "sha256": "70368661b4933e00921efa4dd7d3a5145f971b37e90af953e4935e112bc0a5de",
+      "url": "packages/notes-1.0.0.dfzroom"
+    },
+    {
+      "id": "pet",
+      "name": "桌宠",
+      "version": "1.1.0",
+      "description": "贴在屏幕边上的小猪，会溜达、会睡、会蹦跳",
+      "author": "五五客厅",
+      "color": "#ef5f8a",
+      "emoji": "🐷",
+      "tags": [
+        "桌宠",
+        "陪伴"
+      ],
+      "size": 4998295,
+      "sha256": "b61c0eb53890e5d1e9d72d7880ef6017687364446b305d7460ebc0116f4fa94e",
+      "url": "packages/pet-1.1.0.dfzroom"
+    },
+    {
+      "id": "rain",
+      "name": "雨声",
+      "version": "1.0.0",
+      "description": "实时合成的雨 · 定时入睡 · 不占流量",
+      "author": "五五客厅示例",
+      "color": "#3f7d8c",
+      "emoji": "🌧️",
+      "tags": [
+        "放松",
+        "助眠"
+      ],
+      "size": 4185,
+      "sha256": "b42ea5be61487106f777f4253dadd31a61671456f1ed742fb3ef457b57c9b835",
+      "url": "packages/rain-1.0.0.dfzroom"
+    },
+    {
+      "id": "vod",
+      "name": "看视频",
+      "version": "2.0.0",
+      "description": "纯壳版 · 不带片源 · 可添加苹果CMS采集站",
+      "author": "五五客厅",
+      "color": "#6a4df5",
+      "emoji": "🎬",
+      "tags": [
+        "影视",
+        "播放"
+      ],
+      "size": 16762,
+      "sha256": "4d9115624198d73bc7a94694e6527b306880d656a39cb8bbf0e3534e909d06e9",
+      "url": "packages/vod-2.0.0.dfzroom"
+    }
+  ]
+}
