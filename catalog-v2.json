@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "大肥猪房间商店",
-  "updatedAt": "2026-12-25T16:51:47Z",
+  "updatedAt": "2026-12-25T16:57:24Z",
   "rooms": [
     {
       "id": "adskip",
@@ -22,8 +22,8 @@
     {
       "id": "book",
       "name": "书房",
-      "version": "2.0.0",
-      "description": "纯壳版 · 不带书源 · 可导入 Legado 书源",
+      "version": "1.1.11",
+      "description": "2,800+ 书源 · 番茄榜 · 读到哪记到哪",
       "author": "五五客厅",
       "color": "#b4691c",
       "emoji": "📚",
@@ -31,9 +31,25 @@
         "阅读",
         "找书"
       ],
-      "size": 51651,
-      "sha256": "30c390c44504e642cf6f1bd76206ce7321b9eb0a0bd76bf649a41c54f411f08b",
-      "url": "packages/book-2.0.0.dfzroom"
+      "size": 1446545,
+      "sha256": "08223855c445442f4bfc66da879ae1863596158d68795cc49cd2e16fda2e3412",
+      "url": "packages/book-1.1.11.dfzroom"
+    },
+    {
+      "id": "magnet",
+      "name": "搜磁力",
+      "version": "1.0.0",
+      "description": "10 个源 · 按热度排 · 复制即走",
+      "author": "五五客厅",
+      "color": "#2f6bff",
+      "emoji": "🧲",
+      "tags": [
+        "工具",
+        "搜索"
+      ],
+      "size": 52000,
+      "sha256": "e56bb913c4bfc66193b0f763db3136bab5f112c7d4d3e8dda2be87664fc92a61",
+      "url": "packages/magnet-1.0.0.dfzroom"
     },
     {
       "id": "music",
@@ -102,18 +118,18 @@
     {
       "id": "vod",
       "name": "看视频",
-      "version": "2.0.0",
-      "description": "纯壳版 · 不带片源 · 可添加苹果CMS采集站",
+      "version": "1.0.0",
+      "description": "八个片源 · m3u8 直连 · 接着看",
       "author": "五五客厅",
       "color": "#6a4df5",
       "emoji": "🎬",
       "tags": [
         "影视",
-        "播放"
+        "追剧"
       ],
-      "size": 16762,
-      "sha256": "4d9115624198d73bc7a94694e6527b306880d656a39cb8bbf0e3534e909d06e9",
-      "url": "packages/vod-2.0.0.dfzroom"
+      "size": 262501,
+      "sha256": "b3a05c6a0dde26cfef363b3cdc7c448c774effc05aec8820c97a1fab482d0827",
+      "url": "packages/vod-1.0.0.dfzroom"
     }
   ]
 }
