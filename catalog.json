@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "大肥猪房间商店",
-  "updatedAt": "2026-12-26T08:53:07Z",
+  "updatedAt": "2026-12-26T09:09:34Z",
   "rooms": [
     {
       "id": "adskip",
@@ -118,7 +118,7 @@
     {
       "id": "spark",
       "name": "续火花",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "每日自动续火花 · 本机无障碍执行 · 发没发到以聊天为准",
       "author": "五五客厅",
       "color": "#e24b33",
@@ -128,9 +128,9 @@
         "续火花",
         "本机"
       ],
-      "size": 17289,
-      "sha256": "a015bc4f89bb100231efb9c13116e3469721912c7b44ec3598e6229449423792",
-      "url": "packages/spark-1.0.0.dfzroom"
+      "size": 17404,
+      "sha256": "8054845603cf3d8a25f8992f71c4a95e710f2b89b7551f5ec100e9afa4e0fc8b",
+      "url": "packages/spark-1.0.1.dfzroom"
     },
     {
       "id": "vod",
