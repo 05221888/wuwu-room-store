@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "大肥猪房间商店",
-  "updatedAt": "2026-12-25T16:51:47Z",
+  "updatedAt": "2026-12-26T14:47:08Z",
   "rooms": [
     {
       "id": "book",
@@ -22,8 +22,8 @@
     {
       "id": "music",
       "name": "听音乐",
-      "version": "1.0.0",
-      "description": "千万曲库 · 精选歌单 · 可后台播放",
+      "version": "1.1.0",
+      "description": "千万曲库 · 精选歌单 · 可后台播放 · 睡眠定时",
       "author": "五五客厅",
       "color": "#e0455f",
       "emoji": "🎵",
@@ -31,9 +31,9 @@
         "音乐",
         "歌单"
       ],
-      "size": 83439,
-      "sha256": "94bade961ab0801174d2ff302d33db5c3ed7335072e2a214a330ed0b0599ba91",
-      "url": "packages/music-1.0.0.dfzroom"
+      "size": 86446,
+      "sha256": "95383cc2fce26337d9acf3668721c61f6355ba29e0aa2492e750f91ffc59ca61",
+      "url": "packages/music-1.1.0.dfzroom"
     },
     {
       "id": "notes",
