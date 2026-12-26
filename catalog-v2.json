@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "name": "大肥猪房间商店",
-  "updatedAt": "2026-12-26T14:47:08Z",
+  "updatedAt": "2026-12-26T15:45:40Z",
   "rooms": [
     {
       "id": "adskip",
       "name": "跳广告",
-      "version": "1.0.0",
-      "description": "开屏弹窗自动点 · 按应用开关 · 本地规则",
+      "version": "1.1.0",
+      "description": "选词就跳过 · 开屏弹窗自动点 · 按应用开关 · 本地规则",
       "author": "五五客厅",
       "color": "#d5415c",
       "emoji": "💘",
@@ -15,9 +15,9 @@
         "跳过广告",
         "本机"
       ],
-      "size": 14016,
-      "sha256": "250c2e6ae141b279a71e48e729bcb82f6ecfb2b87af50a028c6dac3918c2e08e",
-      "url": "packages/adskip-1.0.0.dfzroom"
+      "size": 15815,
+      "sha256": "46e2a93a891115ae95a863115049bb7e776e882bc5621307427b8e56bcb44fe4",
+      "url": "packages/adskip-1.1.0.dfzroom"
     },
     {
       "id": "book",
