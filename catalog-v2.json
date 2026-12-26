@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "大肥猪房间商店",
-  "updatedAt": "2026-12-26T09:13:04Z",
+  "updatedAt": "2026-12-26T12:04:43Z",
   "rooms": [
     {
       "id": "adskip",
@@ -118,19 +118,20 @@
     {
       "id": "spark",
       "name": "续火花",
-      "version": "1.0.2",
-      "description": "每日自动续火花 · 本机无障碍执行 · 发没发到以聊天为准",
+      "version": "1.1.0",
+      "description": "每日自动续火花 · 协议直发锁屏也能续 · 本机点击可切换",
       "author": "五五客厅",
       "color": "#e24b33",
       "emoji": "🔥",
       "tags": [
         "抖音",
         "续火花",
+        "协议直发",
         "本机"
       ],
-      "size": 17435,
-      "sha256": "d75be2ef2c30c27611712b83def6e8591f793c6e94e5c02f6a608966c72232e3",
-      "url": "packages/spark-1.0.2.dfzroom"
+      "size": 19366,
+      "sha256": "d6a66346bca13f4786007dad9c31ac50d32adccd66fde0c872f08812d8329db3",
+      "url": "packages/spark-1.1.0.dfzroom"
     },
     {
       "id": "vod",
