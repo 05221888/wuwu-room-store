@@ -2,9 +2,9 @@
 
 `full` 分支是个人版与分享版使用的完整房间商店目录，含内置内容源的房间；纯壳版请继续使用 `main` 分支。
 
-- `catalog-v2.json`：1.1.26+ 完整目录（`adskip`、`book 1.1.11` 含书源、`magnet 1.0.0` 含 10 个磁力源、`music 1.0.0` 网易云/酷我源、`vod 1.0.0` 含片源、`pet`、`notes`、`rain`）。
+- `catalog-v2.json`：1.1.26+ 完整目录（`adskip`、`spark 1.0.0` 续火花、`book 1.1.11` 含书源、`magnet 1.0.0` 含 10 个磁力源、`music 1.0.0` 网易云/酷我源、`vod 1.0.0` 含片源、`pet`、`notes`、`rain`）。
 - `catalog.json`：同内容的兼容目录。
-- `packages/*.dfzroom`：上列 8 个房间包。
+- `packages/*.dfzroom`：上列 9 个房间包。
 
 从大肥猪 **1.1.31+** 起，个人版/分享版构建会把舞台资源 `assets/room-store-mode.txt` 写为 `full` 并读取本分支；纯壳版构建写为 `clean` 并继续读取 `main`（不带内容源的纯壳目录）。1.1.30 及更早版本仍固定读取 `main`。
 
