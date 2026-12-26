@@ -2,7 +2,7 @@
 
 `full` 分支是个人版与分享版使用的完整房间商店目录，含内置内容源的房间；纯壳版请继续使用 `main` 分支。
 
-- `catalog-v2.json`：1.1.26+ 完整目录（`adskip`、`spark 1.0.1` 续火花、`book 1.1.11` 含书源、`magnet 1.0.0` 含 10 个磁力源、`music 1.0.0` 网易云/酷我源、`vod 1.0.0` 含片源、`pet`、`notes`、`rain`）。
+- `catalog-v2.json`：1.1.26+ 完整目录（`adskip`、`spark 1.0.2` 续火花、`book 1.1.11` 含书源、`magnet 1.0.0` 含 10 个磁力源、`music 1.0.0` 网易云/酷我源、`vod 1.0.0` 含片源、`pet`、`notes`、`rain`）。
 - `catalog.json`：同内容的兼容目录。
 - `packages/*.dfzroom`：上列 9 个房间包。
 
