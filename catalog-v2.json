@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "name": "大肥猪房间商店",
-  "updatedAt": "2026-12-27T02:24:26Z",
+  "updatedAt": "2026-12-27T02:49:47Z",
   "rooms": [
     {
       "id": "adskip",
       "name": "跳广告",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "description": "选词就跳过 · 开屏弹窗自动点 · 按应用开关 · 本地规则",
       "author": "五五客厅",
       "color": "#d5415c",
@@ -15,9 +15,9 @@
         "跳过广告",
         "本机"
       ],
-      "size": 15860,
-      "sha256": "c9fb38ffdeb53eef4e751409b1de7ace6dcbd30b10602923134e60c5df9edc0f",
-      "url": "packages/adskip-1.1.1.dfzroom"
+      "size": 15839,
+      "sha256": "1d29fd869310f5725a048a788dfb0335d718f13b5586a8d23fb3f54afc454298",
+      "url": "packages/adskip-1.1.2.dfzroom"
     },
     {
       "id": "book",
@@ -118,7 +118,7 @@
     {
       "id": "spark",
       "name": "续火花",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "description": "每日自动续火花 · 协议直发锁屏也能续 · 本机点击可切换",
       "author": "五五客厅",
       "color": "#e24b33",
@@ -129,9 +129,9 @@
         "协议直发",
         "本机"
       ],
-      "size": 19442,
-      "sha256": "d9ed77659227b6a48280622de9604b0a76155650df38e058fbb49c46d794f1d6",
-      "url": "packages/spark-1.1.1.dfzroom"
+      "size": 19409,
+      "sha256": "aa0b3731ed879a823ecc75997a735b1570a77acc987a47f6bd09adf02a02baf4",
+      "url": "packages/spark-1.1.2.dfzroom"
     },
     {
       "id": "vod",
