@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "大肥猪房间商店",
-  "updatedAt": "2026-12-27T16:24:03Z",
+  "updatedAt": "2026-12-27T17:27:33Z",
   "rooms": [
     {
       "id": "adskip",
@@ -38,8 +38,8 @@
     {
       "id": "goal",
       "name": "目标与复盘",
-      "version": "1.0.0",
-      "description": "每日目标 · 时间块到点提醒 · 7 种复盘模板 · 闲暇抽签",
+      "version": "1.0.1",
+      "description": "每日目标 · 时间块到点提醒 · 7 种复盘模板 · 闲暇抽签 · DSH AI 复盘",
       "author": "五五客厅",
       "color": "#2e7d52",
       "emoji": "🎯",
@@ -48,14 +48,16 @@
         "目标",
         "复盘"
       ],
-      "size": 35104,
-      "sha256": "8771f09b082151e5d44a5ed7542c5273c7f195a28ae992ce6f124848e88d527f",
-      "url": "packages/goal-1.0.0.dfzroom",
+      "size": 42337,
+      "sha256": "89f3e0c39ca6fc1a165d38ccf43d8f9399566330aed7d527bd5c35f9001c3da6",
+      "url": "packages/goal-1.0.1.dfzroom",
       "caps": [
         "prefs",
         "notify",
         "clipboard",
-        "alarm"
+        "alarm",
+        "shell",
+        "ai"
       ]
     },
     {
