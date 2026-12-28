@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "name": "大肥猪房间商店",
-  "updatedAt": "2026-12-28T04:14:28Z",
+  "updatedAt": "2026-12-28T05:49:44Z",
   "rooms": [
     {
       "id": "book",
       "name": "书房",
       "version": "2.1.0",
       "description": "不带书源 · 可导入 Legado / 网页内嵌 / legado:// 等各种书源",
-      "author": "五五客厅",
+      "author": "小肥猪",
       "color": "#b4691c",
       "emoji": "📚",
       "tags": [
@@ -16,7 +16,7 @@
         "找书"
       ],
       "size": 53479,
-      "sha256": "32bd971526ea9afe518798427355e0ddaee8a900d1e16b86b3f884022e485288",
+      "sha256": "dddbc7825a1856dd7074753919a01df7f9c22faf7a47749274d488bf76092220",
       "url": "packages/book-2.1.0.dfzroom"
     },
     {
@@ -24,7 +24,7 @@
       "name": "目标与复盘",
       "version": "1.0.1",
       "description": "每日目标 · 时间块到点提醒 · 7 种复盘模板 · 闲暇抽签 · DSH AI 复盘",
-      "author": "五五客厅",
+      "author": "小肥猪",
       "color": "#2e7d52",
       "emoji": "🎯",
       "tags": [
@@ -32,8 +32,8 @@
         "目标",
         "复盘"
       ],
-      "size": 42337,
-      "sha256": "89f3e0c39ca6fc1a165d38ccf43d8f9399566330aed7d527bd5c35f9001c3da6",
+      "size": 42335,
+      "sha256": "f66cbc8de8b7c70e2b4a73431f479524056106df00635c7ad94b0dd69c8c6246",
       "url": "packages/goal-1.0.1.dfzroom",
       "caps": [
         "prefs",
@@ -49,15 +49,15 @@
       "name": "听音乐",
       "version": "1.1.0",
       "description": "千万曲库 · 精选歌单 · 可后台播放 · 睡眠定时",
-      "author": "五五客厅",
+      "author": "小肥猪",
       "color": "#e0455f",
       "emoji": "🎵",
       "tags": [
         "音乐",
         "歌单"
       ],
-      "size": 86446,
-      "sha256": "95383cc2fce26337d9acf3668721c61f6355ba29e0aa2492e750f91ffc59ca61",
+      "size": 86443,
+      "sha256": "c1eb7b81d3c31f5291c32db7e7060b892f126113029e9e087fe3ee1b53c0eed6",
       "url": "packages/music-1.1.0.dfzroom"
     },
     {
@@ -65,15 +65,15 @@
       "name": "随手记",
       "version": "1.0.0",
       "description": "不用登录的便签 · 离线保存 · 一屏写完",
-      "author": "五五客厅示例",
+      "author": "小肥猪示例",
       "color": "#c9742a",
       "emoji": "📝",
       "tags": [
         "效率",
         "笔记"
       ],
-      "size": 2974,
-      "sha256": "70368661b4933e00921efa4dd7d3a5145f971b37e90af953e4935e112bc0a5de",
+      "size": 2973,
+      "sha256": "4fdb8f597d3f3b1ab389129bdba36bdc63302819d622ed76d0f61c36889fbf30",
       "url": "packages/notes-1.0.0.dfzroom"
     },
     {
@@ -81,15 +81,15 @@
       "name": "桌宠",
       "version": "1.1.0",
       "description": "贴在屏幕边上的小猪，会溜达、会睡、会蹦跳",
-      "author": "五五客厅",
+      "author": "小肥猪",
       "color": "#ef5f8a",
       "emoji": "🐷",
       "tags": [
         "桌宠",
         "陪伴"
       ],
-      "size": 4998295,
-      "sha256": "b61c0eb53890e5d1e9d72d7880ef6017687364446b305d7460ebc0116f4fa94e",
+      "size": 4998291,
+      "sha256": "a4f2237758419dd06d4bcbbee1e5a63c8421dbf65bb072a245b5aabe6475911d",
       "url": "packages/pet-1.1.0.dfzroom"
     },
     {
@@ -97,15 +97,15 @@
       "name": "雨声",
       "version": "1.0.0",
       "description": "实时合成的雨 · 定时入睡 · 不占流量",
-      "author": "五五客厅示例",
+      "author": "小肥猪示例",
       "color": "#3f7d8c",
       "emoji": "🌧️",
       "tags": [
         "放松",
         "助眠"
       ],
-      "size": 4185,
-      "sha256": "b42ea5be61487106f777f4253dadd31a61671456f1ed742fb3ef457b57c9b835",
+      "size": 4182,
+      "sha256": "badeea38ee284fbe2494f3495b0db7b9bd71d9d4f8c9c79747294089ed9c4e26",
       "url": "packages/rain-1.0.0.dfzroom"
     },
     {
@@ -113,15 +113,15 @@
       "name": "看视频",
       "version": "2.1.0",
       "description": "不带片源 · 可加苹果CMS / TVBox / m3u / txt 等各种片源",
-      "author": "五五客厅",
+      "author": "小肥猪",
       "color": "#6a4df5",
       "emoji": "🎬",
       "tags": [
         "影视",
         "播放"
       ],
-      "size": 21931,
-      "sha256": "1df05f1aed099e52973c4048cda0efa571903c610c9938d94dc12a5aecef6edc",
+      "size": 21930,
+      "sha256": "01171250f7ee621a291924c6097f66d50fe89c6f902823a89cc3928c17359df5",
       "url": "packages/vod-2.1.0.dfzroom"
     }
   ]
