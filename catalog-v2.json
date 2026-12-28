@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "大肥猪房间商店",
-  "updatedAt": "2026-12-27T17:27:33Z",
+  "updatedAt": "2026-12-28T04:14:28Z",
   "rooms": [
     {
       "id": "adskip",
@@ -22,8 +22,8 @@
     {
       "id": "book",
       "name": "书房",
-      "version": "2.0.0",
-      "description": "纯壳版 · 不带书源 · 可导入 Legado 书源",
+      "version": "2.1.0",
+      "description": "不带书源 · 可导入 Legado / 网页内嵌 / legado:// 等各种书源",
       "author": "五五客厅",
       "color": "#b4691c",
       "emoji": "📚",
@@ -31,9 +31,9 @@
         "阅读",
         "找书"
       ],
-      "size": 51651,
-      "sha256": "30c390c44504e642cf6f1bd76206ce7321b9eb0a0bd76bf649a41c54f411f08b",
-      "url": "packages/book-2.0.0.dfzroom"
+      "size": 53479,
+      "sha256": "32bd971526ea9afe518798427355e0ddaee8a900d1e16b86b3f884022e485288",
+      "url": "packages/book-2.1.0.dfzroom"
     },
     {
       "id": "goal",
@@ -127,8 +127,8 @@
     {
       "id": "vod",
       "name": "看视频",
-      "version": "2.0.0",
-      "description": "纯壳版 · 不带片源 · 可添加苹果CMS采集站",
+      "version": "2.1.0",
+      "description": "不带片源 · 可加苹果CMS / TVBox / m3u / txt 等各种片源",
       "author": "五五客厅",
       "color": "#6a4df5",
       "emoji": "🎬",
@@ -136,9 +136,9 @@
         "影视",
         "播放"
       ],
-      "size": 16762,
-      "sha256": "4d9115624198d73bc7a94694e6527b306880d656a39cb8bbf0e3534e909d06e9",
-      "url": "packages/vod-2.0.0.dfzroom"
+      "size": 21931,
+      "sha256": "1df05f1aed099e52973c4048cda0efa571903c610c9938d94dc12a5aecef6edc",
+      "url": "packages/vod-2.1.0.dfzroom"
     }
   ]
 }
