@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "大肥猪房间商店",
-  "updatedAt": "2026-12-27T17:27:33Z",
+  "updatedAt": "2026-12-29T17:28:49Z",
   "rooms": [
     {
       "id": "adskip",
@@ -22,7 +22,7 @@
     {
       "id": "book",
       "name": "书房",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "description": "2,800+ 书源 · 番茄榜 · 读到哪记到哪",
       "author": "五五客厅",
       "color": "#b4691c",
@@ -31,9 +31,9 @@
         "阅读",
         "找书"
       ],
-      "size": 1446545,
-      "sha256": "08223855c445442f4bfc66da879ae1863596158d68795cc49cd2e16fda2e3412",
-      "url": "packages/book-1.1.11.dfzroom"
+      "size": 1447998,
+      "sha256": "e58e64bdf6d295ec6640d292565fea1a150ccf2fccc7cee544d4975593c9b4c6",
+      "url": "packages/book-1.1.12.dfzroom"
     },
     {
       "id": "goal",
