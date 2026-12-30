@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "大肥猪房间商店",
-  "updatedAt": "2026-12-28T05:49:44Z",
+  "updatedAt": "2026-12-30T19:58:09Z",
   "rooms": [
     {
       "id": "book",
@@ -107,6 +107,26 @@
       "size": 4182,
       "sha256": "badeea38ee284fbe2494f3495b0db7b9bd71d9d4f8c9c79747294089ed9c4e26",
       "url": "packages/rain-1.0.0.dfzroom"
+    },
+    {
+      "id": "recorder",
+      "name": "录屏",
+      "version": "1.0.0",
+      "description": "无感录屏 · 贴边一键开录 · 系统声音/麦克风 · 点击小标 · 转屏分段 · 录屏列表",
+      "author": "小肥猪",
+      "color": "#d9433a",
+      "emoji": "📹",
+      "tags": [
+        "工具",
+        "录屏"
+      ],
+      "size": 12458,
+      "sha256": "d0db33badda2823c06f64102cbd2ac4cd5febc3fee7ce6f2cf0908c57130764d",
+      "url": "packages/recorder-1.0.0.dfzroom",
+      "caps": [
+        "rec",
+        "shell"
+      ]
     },
     {
       "id": "vod",
