@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "大肥猪房间商店",
-  "updatedAt": "2026-12-30T19:58:09Z",
+  "updatedAt": "2026-12-30T20:04:56Z",
   "rooms": [
     {
       "id": "book",
@@ -120,8 +120,8 @@
         "工具",
         "录屏"
       ],
-      "size": 12458,
-      "sha256": "d0db33badda2823c06f64102cbd2ac4cd5febc3fee7ce6f2cf0908c57130764d",
+      "size": 12425,
+      "sha256": "3a5f269e4e335cee7501916f7081a9a90d3deb126dd21efd8c6173b4bfa87ee2",
       "url": "packages/recorder-1.0.0.dfzroom",
       "caps": [
         "rec",
