@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "大肥猪房间商店",
-  "updatedAt": "2026-12-31T07:39:34Z",
+  "updatedAt": "2026-12-31T07:43:08Z",
   "rooms": [
     {
       "id": "book",
@@ -111,7 +111,7 @@
     {
       "id": "recorder",
       "name": "录屏",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "真·无感录屏 · 贴边一键开录 · 状态只在贴边小窗显示 · 麦克风（屏幕外声音）/无声 · 点击小标 · 转屏分段 · 录屏列表",
       "author": "小肥猪",
       "color": "#d9433a",
@@ -120,9 +120,9 @@
         "工具",
         "录屏"
       ],
-      "size": 12595,
-      "sha256": "976ee2906cba36243e54e2ef5a17ed0af9b91eef7d586e843663b8c490d54555",
-      "url": "packages/recorder-1.0.2.dfzroom",
+      "size": 12870,
+      "sha256": "0bee7dd95749a881bfdf3a1418f06d8908076510f9ce3fa9f90bce3a7178af52",
+      "url": "packages/recorder-1.0.3.dfzroom",
       "caps": [
         "rec",
         "shell"
