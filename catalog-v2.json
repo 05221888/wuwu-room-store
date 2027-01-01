@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "大肥猪房间商店",
-  "updatedAt": "2026-12-31T07:43:08Z",
+  "updatedAt": "2027-01-01T04:34:12Z",
   "rooms": [
     {
       "id": "adskip",
@@ -22,18 +22,18 @@
     {
       "id": "book",
       "name": "书房",
-      "version": "1.1.13",
+      "version": "1.1.24",
       "description": "2,800+ 书源 · 番茄榜 · 读到哪记到哪",
-      "author": "五五客厅",
+      "author": "小肥猪",
       "color": "#b4691c",
       "emoji": "📚",
       "tags": [
         "阅读",
         "找书"
       ],
-      "size": 1448119,
-      "sha256": "94f53f8ff3f8400f64c035a3895d52d6f097ffc0ad395ccae3167e6f9ae145a1",
-      "url": "packages/book-1.1.13.dfzroom"
+      "size": 1442691,
+      "sha256": "2b36fb9a67e6472dbfe9a97d1447156471a5bc5e87dcc468360c30f0c0eb48bd",
+      "url": "packages/book-1.1.24.dfzroom"
     },
     {
       "id": "goal",
@@ -143,7 +143,7 @@
     {
       "id": "recorder",
       "name": "录屏",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "真·无感录屏 · 贴边一键开录 · 状态只在贴边小窗显示 · 麦克风（屏幕外声音）/无声 · 点击小标 · 转屏分段 · 录屏列表",
       "author": "小肥猪",
       "color": "#d9433a",
@@ -152,9 +152,9 @@
         "工具",
         "录屏"
       ],
-      "size": 12870,
-      "sha256": "0bee7dd95749a881bfdf3a1418f06d8908076510f9ce3fa9f90bce3a7178af52",
-      "url": "packages/recorder-1.0.3.dfzroom",
+      "size": 12995,
+      "sha256": "acad327ed1d738ba561362169967def2cc3f0ac0a2e8fc3d52d6714a902272e5",
+      "url": "packages/recorder-1.0.4.dfzroom",
       "caps": [
         "rec",
         "shell"
